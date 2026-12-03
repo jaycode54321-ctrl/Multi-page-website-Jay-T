@@ -25,7 +25,7 @@ ul.topnav li a:hover {
 
 div.flex-container {
   display: flex;
-  flex-direction: row;
+  flex-direction:column;
 }
 
 div.flex-container > div {
