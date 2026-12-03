@@ -1,8 +1,14 @@
 body{
 background-color:brown
 }
+body {
+  background-color: brown;
+}
+
 ul.topnav {
   display: flex;
+  flex-direction: column;
+  width: 200px;
   list-style-type: none;
   margin: 0;
   padding: 0;
@@ -25,7 +31,7 @@ ul.topnav li a:hover {
 
 div.flex-container {
   display: flex;
-  flex-direction:column;
+  flex-direction: column;
 }
 
 div.flex-container > div {
