@@ -1,10 +1,6 @@
 body{
 background-color:brown
 }
-body {
-  background-color: brown;
-}
-
 ul.topnav {
   display: flex;
   flex-direction: column;
