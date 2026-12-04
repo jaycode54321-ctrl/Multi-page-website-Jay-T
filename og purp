@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Original Purpose and Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <ul class="topnav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="history.html">History</a></li>
+    <li><a href="original-purpose.html">Original Purpose and Today</a></li>
+    <li><a href="#">Habits and Behaviors</a></li>
+  </ul>
+
+  <div class="content-wrapper">
+    <h1>Original Purpose and Today</h1>
+    
+    <div class="main-content">
+      <h1>Herding on the Farm</h1>
+      <p>Originally, German Shepherds were bred for a very specific job: herding and protecting sheep on farms across Germany. Their main responsibility was to guide large flocks of sheep through open fields, make sure the animals didn't wander off into crops, and protect the flock from predators like wolves. Because farmers needed dogs that were smart, athletic, and tireless, German Shepherds were bred to work long hours in all kinds of weather, using their incredible agility and focus to keep the farm running smoothly.</p>
+   <img src="dog.jpeg" alt="A German Shepherd">        
+      <h2>What They Do Today</h2>
+      <p>Today, people use them as guide dogs and as home pets. In families, German Shepherds are known for being deeply loyal, protective, and affectionate companions. Because they are so intelligent and eager to please, they also excel in modern working roles such as police K9 units, search-and-rescue teams, and therapy work.</p>
+    </div>
+  </div>
+
+</body>
+</html>
