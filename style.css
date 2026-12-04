@@ -1,27 +1,37 @@
 body {
   background-color: brown;
-  display: flex;         
-  flex-direction: row;   
+  display: flex;
+  flex-direction: row;
   align-items: flex-start;
   margin: 0;
 }
-h1{
+
+h1 {
   text-align: center;
   color: #ffffff;
-} 
-.main-content {
-  padding: 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
   flex-grow: 1;
+  padding: 20px;
 }
+
+.main-content {
+  padding: 0;
 }
+
 ul.topnav {
   display: flex;
   flex-direction: column;
   width: 200px;
+  min-height: 100vh;
   list-style-type: none;
   margin: 0;
   padding: 0;
   background-color: #333333;
+  flex-shrink: 0;
 }
 
 /* Style links in topnav */
@@ -38,14 +48,6 @@ ul.topnav li a:hover {
   color: black;
 }
 
-div.flex-container {
-  display: flex;
-  flex-direction: column;
-}
-
-div.flex-container > div {
-  margin: 10px;
-}
 img {
   display: block;
   margin-top: 20px;
