@@ -10,8 +10,9 @@ h1{
   color: #ffffff;
 } 
 .main-content {
-  margin-left: 220px; 
   padding: 20px;
+  flex-grow: 1;
+}
 }
 ul.topnav {
   display: flex;
